@@ -1,7 +1,7 @@
 {
- "ver": "clock-1.8",
- "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.8-update.bin",
- "md5": "1b7248dc59b56e953a7d6ce2c7073288",
+ "ver": "clock-1.9",
+ "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.9-update.bin",
+ "md5": "85f8f6af0f953692533e6085982dd08b",
  "size": 1385088,
- "note": "時刻と温湿度だけのモード3つ（ビッグ・左右分割・ゲージ）"
+ "note": "ビッグの下の段を、左に温湿度・右に秒に"
 }
