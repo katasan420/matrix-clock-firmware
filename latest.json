@@ -1,7 +1,7 @@
 {
- "ver": "clock-1.5",
- "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.5-update.bin",
- "md5": "5ed9ff95c93ea7a551efaaece8811e34",
- "size": 1357056,
- "note": "自動アップデートと、普段使い向けの設定画面"
+ "ver": "clock-1.6",
+ "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.6-update.bin",
+ "md5": "ba1f2031207351456e9e4e4880ac3308",
+ "size": 1382112,
+ "note": "新しいモード4つ（全部入り・積み上がる数字・アクアリウム・天気予報）と天気の場所選び"
 }
