@@ -1,7 +1,7 @@
 {
- "ver": "clock-1.7",
- "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.7-update.bin",
- "md5": "08645545d12f0c143829e22872d9cd7c",
- "size": 1382304,
- "note": "全部入りのデザインを変更（時刻・天気と室温の横並び・日付の帯）"
+ "ver": "clock-1.8",
+ "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.8-update.bin",
+ "md5": "1b7248dc59b56e953a7d6ce2c7073288",
+ "size": 1385088,
+ "note": "時刻と温湿度だけのモード3つ（ビッグ・左右分割・ゲージ）"
 }
