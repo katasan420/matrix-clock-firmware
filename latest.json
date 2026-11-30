@@ -1,7 +1,7 @@
 {
- "ver": "clock-1.10",
- "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.10-update.bin",
- "md5": "8dff8ef5b37d8ccf676718ebdef5a47a",
- "size": 1388944,
- "note": "ビッグを作り直し（時刻を少し小さく・温湿度を大きく）、数字の送り（スライド・フェード）"
+ "ver": "clock-1.11",
+ "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.11-update.bin",
+ "md5": "5f1fe652430d7cd3ef5e019f6632c8ae",
+ "size": 1389888,
+ "note": "夜の時間帯にビッグを暗い赤橙で表示（夜の表示を選べる）"
 }
