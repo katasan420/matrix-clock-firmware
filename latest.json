@@ -1,7 +1,7 @@
 {
- "ver": "clock-1.11",
- "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.11-update.bin",
- "md5": "5f1fe652430d7cd3ef5e019f6632c8ae",
- "size": 1389888,
- "note": "夜の時間帯にビッグを暗い赤橙で表示（夜の表示を選べる）"
+ "ver": "clock-1.12",
+ "url": "https://raw.githubusercontent.com/katasan420/matrix-clock-firmware/main/matrix-clock-1.12-update.bin",
+ "md5": "196a6654c31708cdd879264f57077652",
+ "size": 1390368,
+ "note": "夜の時間帯でも、設定画面で選んだモードに切り替わるように"
 }
